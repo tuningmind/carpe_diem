@@ -86,14 +86,13 @@ header {
   padding-top: .6em;
   color: black;
   font-size: 1em;
-  font-weight: 900;
   text-align: center;
   background-color: #8fb339;
   transform: rotate(345deg);
   align-self: flex-start; }
 
 #points {
-  font-size: 2em; }
+  font-size: 1.8em; }
 
 main {
   display: flex;
@@ -138,15 +137,16 @@ img {
   flex-direction: column;
   justify-content: center;
   text-align: right; }
-  #display p {
-    font-size: .9em;
-    box-shadow: inset 1px 3px 6px 1px gray;
-    background-color: lightgray;
-    color: #303030;
-    height: 1.45em;
-    border-radius: 5px;
-    padding-top: .4em;
-    padding-right: .2em; }
+
+#display p {
+  font-size: .9em;
+  box-shadow: inset 1px 3px 6px 1px gray;
+  background-color: lightgray;
+  color: #303030;
+  height: 1.45em;
+  border-radius: 5px;
+  padding-top: .4em;
+  padding-right: .2em; }
 
 #display-final {
   width: 16.5em;
@@ -157,12 +157,13 @@ img {
   flex-direction: column;
   justify-content: center;
   text-align: center; }
-  #display-final p {
-    font-size: 1.2em;
-    background-color: #8D9A7A;
-    color: black;
-    padding-top: .4em;
-    padding-right: .2em; }
+
+#display-final p {
+  font-size: 1.2em;
+  background-color: #8D9A7A;
+  color: black;
+  padding-top: .4em;
+  padding-right: .2em; }
 
 #hand {
   display: flex;
@@ -223,8 +224,9 @@ footer {
   font-size: 1.5em;
   width: 100vw;
   min-height: 4em; }
-  footer p {
-    padding-top: .3em; }
+
+footer p {
+  padding-top: .3em; }
 
 #footer {
   display: inline-flex;

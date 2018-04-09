@@ -228,7 +228,7 @@ class App extends Component {
           />            
           <button id="rules" onClick={this.setShowRules}>Rules</button>
           <Instructions 
-              gamestate={this.state}
+            gamestate={this.state}
           />
         </main>
         <footer>
