@@ -49,7 +49,8 @@ class Card extends Component {
 
       if (this.props.isPlayableCard(card)) {
         this.props.applyCard(card)
-        this.props.setHandPlayability(false)
+        
+        this.props.setHandPlayability(this.checkHandPlayability(this.gamestate.hand))
       } else {this.unplayableMessage(card)}
     } else {this.props.setMessage('Please click for new hand')}
   }

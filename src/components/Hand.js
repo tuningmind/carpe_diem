@@ -15,9 +15,9 @@ class Hand extends Component {
             applyCard={this.props.applyCard}
             setMessage={this.props.setMessage}
             isPlayableCard={this.props.isPlayableCard}
+            checkHandPlayability={this.props.checkHandPlayability}
             showProspectivePoints={this.props.showProspectivePoints}
             setCurrentCard={this.props.setCurrentCard}
-            checkHandPlayability={this.props.checkHandPlayability}
             setHandPlayability={this.props.setHandPlayability}
           />
         )
