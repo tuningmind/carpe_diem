@@ -19,8 +19,14 @@ class Card extends Component {
     } else {card.nsf = false}
   }
 
-  setPlayableCard(card) {
+  // card is checked for playability given the current gamestate
+  // does the player have enough energy and money to play this card
+  setPlayableClick(card) {
     card.playable = this.props.isPlayableCard(card)
+  }
+  
+  setPlayableCard(card, isPlayable) {
+	card.playable = isPlayable 
   }
 
   unplayableMessage(card) {
@@ -44,11 +50,12 @@ class Card extends Component {
     if (this.props.gamestate.playableHand) {
       this.setTired(card)
       this.setNsf(card)
-      this.setPlayableCard(card)
+      this.setPlayableClick(card)
       this.props.setCurrentCard(card)
 
-      if (this.props.isPlayableCard(card)) {
+      if (this.props.isPlayableCard(card) && card.playable) {
         this.props.applyCard(card)
+		this.setPlayableCard(card, false)
         
         this.props.setHandPlayability(this.checkHandPlayability(this.gamestate.hand))
       } else {this.unplayableMessage(card)}

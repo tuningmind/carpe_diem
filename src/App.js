@@ -79,7 +79,8 @@ class App extends Component {
   }
 
   /*
-   * Takes a card object
+   * Takes a card object and returns true if it is playable with the current
+   * state of the game's dollars and energy, or false if not. 
    */
   isPlayableCard(card) {
     if (this.state.dollars + card.dollars - 4 < 0) {
@@ -103,15 +104,15 @@ class App extends Component {
     const handNumbers = deck.slice(-4)
     const handArray = handNumbers.map((num) => Cards[num]) 
     const unused = deck.slice(0, deck.length -4)
-    const playable = this.checkHandPlayability(handArray)
-    this.setHandPlayability(playable)
+    const handIsPlayable = this.checkHandPlayability(handArray)
+    this.setHandPlayability(handIsPlayable)
 
     this.setState({
       hand: handArray,
       unused: unused,
       day: this.state.day + 1,
       msg: 'Seize another card',
-      showNewHandButton: !playable
+      showNewHandButton: !handIsPlayable 
     })
     return handArray
   }
